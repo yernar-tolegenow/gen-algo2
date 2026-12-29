@@ -1,0 +1,9 @@
+data/
+weights/
+runs/
+checkpoints/
+evaluators/weights/
+*.pt
+*.pth
+*.zip
+__pycache__/
